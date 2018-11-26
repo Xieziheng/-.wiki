@@ -27,7 +27,7 @@
 
 压缩列表节点各个组成部分
 
-
+![](images／Image.png)
 
 详解各个组成部分：
 ##### 6.2.1 previous_entry_length
